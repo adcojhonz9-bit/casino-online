@@ -1,0 +1,97 @@
+/* ===== RESET BÁSICO ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background-color: #1b1b1b;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 40px;
+}
+
+/* ===== CONTENEDORES ===== */
+#welcome-screen,
+#login-form,
+#register-form,
+#user-panel {
+  background: #2a2a2a;
+  padding: 30px 40px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.05);
+  max-width: 400px;
+  width: 100%;
+}
+
+.hidden {
+  display: none;
+}
+
+/* ===== TITULOS ===== */
+h1, h2 {
+  margin-bottom: 20px;
+  color: #f5c518;
+}
+
+/* ===== BOTONES ===== */
+button {
+  background: #f5c518;
+  color: #1b1b1b;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #ffe25e;
+}
+
+/* ===== INPUTS ===== */
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: none;
+  border-radius: 5px;
+}
+
+/* ===== SLOTS ===== */
+.slot-machine {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.reel {
+  background: #111;
+  color: #fff;
+  font-size: 40px;
+  padding: 20px;
+  margin: 0 5px;
+  border: 2px solid #f5c518;
+  border-radius: 10px;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ===== MENSAJE ===== */
+#result-message {
+  margin-top: 10px;
+  font-weight: bold;
+}
+  
